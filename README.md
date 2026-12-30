@@ -9,6 +9,7 @@
     Parisa Shahabinejad&emsp;
     Jona Otholt&emsp;
     Antonio Rueda-Toicen&emsp;
+    Christoph Meinel&emsp;
     Gerard de Melo
     <br><br>
     Hasso Plattner Institute, University of Potsdam
@@ -20,9 +21,9 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2604.25072" target="_blank"><img src="https://img.shields.io/badge/WACV-2027-6f42c1"></a>
+  <a href="https://openaccess.thecvf.com/content/WACV2027/html/Wang_Beyond_Accuracy_Benchmarking_Cross-Task_Consistency_in_Unified_Multimodal_Models_WACV_2027_paper.html" target="_blank"><img src="https://img.shields.io/badge/WACV-2027-6f42c1"></a>
   <a href="https://arxiv.org/abs/2604.25072" target="_blank"><img src="https://img.shields.io/badge/arXiv-2604.25072-b31b1b"></a>
-  <a href="https://arxiv.org/pdf/2604.25072" target="_blank"><img src="https://img.shields.io/badge/Paper-📖-blue"></a>
+  <a href="https://openaccess.thecvf.com/content/WACV2027/papers/Wang_Beyond_Accuracy_Benchmarking_Cross-Task_Consistency_in_Unified_Multimodal_Models_WACV_2027_paper.pdf" target="_blank"><img src="https://img.shields.io/badge/Paper-📖-blue"></a>
   <a href="https://weixingw.github.io/xtc-bench/" target="_blank"><img src="https://img.shields.io/badge/Project-🚀-blue"></a>
   <a href="https://huggingface.co/datasets/XTC-Bench/xtc-dataset" target="_blank"><img src="https://img.shields.io/badge/Dataset-🤗-blue"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green"></a>
@@ -50,9 +51,13 @@ Unified Multimodal Models (uMMs) aim to support both visual understanding and vi
 
 ## 🔥 News
 
+- **[2026-12]** Our **WACV 2027 paper** is now available in the [CVF Open Access proceedings](https://openaccess.thecvf.com/content/WACV2027/html/Wang_Beyond_Accuracy_Benchmarking_Cross-Task_Consistency_in_Unified_Multimodal_Models_WACV_2027_paper.html)! 🎉
 - **[2026-11]** XTC-Bench has been accepted to **WACV 2027**! 🎉
 - **[2026-04-27]** The [paper](https://arxiv.org/abs/2604.25072) is available on arXiv.
 - **[2026-04-21]** We released the code and the [XTC-Bench dataset](https://huggingface.co/datasets/XTC-Bench/xtc-dataset).
+
+> [!NOTE]
+> The published paper includes Semantic Agreement (SA) and AW-SA. The public evaluation code is still being updated; these metrics are not yet implemented in this repository. See [Quick Start](#-quick-start) for the currently supported metrics.
 
 ## 📋 Contents
 
@@ -110,7 +115,7 @@ Each reference image passes through three stages: scene graph generation with kM
 ## 📈 Results
 
 > [!NOTE]
-> These are the results of the WACV 2027 version. The [arXiv v1](https://arxiv.org/abs/2604.25072) from April 2026 reports earlier results, with CCTA as its main metric.
+> These are the results of the [published WACV 2027 paper](https://openaccess.thecvf.com/content/WACV2027/html/Wang_Beyond_Accuracy_Benchmarking_Cross-Task_Consistency_in_Unified_Multimodal_Models_WACV_2027_paper.html). The [arXiv v1](https://arxiv.org/abs/2604.25072) from April 2026 reports earlier results, with CCTA as its main metric.
 
 All scores are averaged over all reference facts, so facts that a model does not express count against it. Higher is better. Models are sorted by SA within each group, and the best open-source score in each column is in bold.
 
@@ -554,14 +559,13 @@ Each ground-truth bundle contains the run structure expected by `run_sequential.
 If you find XTC-Bench useful in your research, please cite our paper and give this repository a star ⭐.
 
 ```bibtex
-@misc{wang2026accuracybenchmarkingcrosstaskconsistency,
-      title={Beyond Accuracy: Benchmarking Cross-Task Consistency in Unified Multimodal Models}, 
-      author={Weixing Wang and Liudvikas Zekas and Anton Hackl and Constantin Alexander Auga and Parisa Shahabinejad and Jona Otholt and Antonio Rueda-Toicen and Gerard de Melo},
-      year={2026},
-      eprint={2604.25072},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2604.25072}, 
+@inproceedings{wang2027beyond,
+  title={Beyond Accuracy: Benchmarking Cross-Task Consistency in Unified Multimodal Models},
+  author={Wang, Weixing and Zekas, Liudvikas and Hackl, Anton and Auga, Constantin Alexander and Shahabinejad, Parisa and Otholt, Jona and Rueda-Toicen, Antonio and Meinel, Christoph and de Melo, Gerard},
+  booktitle={Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year={2027},
+  pages={146--155},
+  url={https://openaccess.thecvf.com/content/WACV2027/html/Wang_Beyond_Accuracy_Benchmarking_Cross-Task_Consistency_in_Unified_Multimodal_Models_WACV_2027_paper.html}
 }
 ```
 
